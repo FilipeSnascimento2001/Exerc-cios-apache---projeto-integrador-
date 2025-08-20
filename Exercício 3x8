@@ -1,0 +1,22 @@
+package exerciciolista3x8;
+import java.util.Scanner;
+
+public class Exerciciolista3x8 {
+    public static void main(String[] args) {
+    double d,c1,cpfm1,cpfm2,c2,sf;
+    Scanner e=new Scanner(System.in);
+    System.out.println("Valor do deposito: ");
+    d=e.nextDouble();
+    System.out.println("Valor do primeiro cheque é:");
+    c1=e.nextDouble();
+    cpfm1=c1*0.38/100.0;
+    System.out.println("Valor do segundo cheque é:");
+    c2=e.nextDouble();
+    cpfm2=c2*0.38/100.0;
+    sf=d-c1-c2-cpfm1-cpfm2;
+    System.out.printf("Valor do saldo final é: %.2f",sf);
+    
+
+    }
+    
+}
