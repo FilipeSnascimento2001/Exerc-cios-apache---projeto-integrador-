@@ -1,0 +1,19 @@
+package exercicio;
+import java.lang.Math;
+import java.util.Scanner;
+
+public class Exercicio {
+    public static void main(String[] args) {
+        double pi0,pi,area,area0,raio;
+        Scanner e=new Scanner(System.in);
+        System.out.println("Insira o valor de raio.");
+        raio=e.nextDouble();
+        pi=Math.PI;
+        pi0=3.1415;
+        area=pi*Math.pow(raio, 2);
+        area0=pi0*raio*raio;
+        System.out.printf("Área = %f\nÁrea0 = %f\n",area,area0);
+        
+    }
+    
+}
