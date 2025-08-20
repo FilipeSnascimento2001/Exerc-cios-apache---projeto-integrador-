@@ -1,0 +1,18 @@
+package exerciciolista3x6;
+import java.util.Scanner;
+public class Exerciciolista3x6 {
+    public static void main(String[] args) {
+    double fabric,carro,lucro,imposto,precof;
+    Scanner e=new Scanner(System.in);
+    System.out.println("Insira o valor de fabrica do veiculo: ");
+    carro=e.nextDouble();
+    lucro=carro*0.15;
+    fabric=carro+lucro;
+    imposto=carro*0.7;
+    precof=fabric+lucro+imposto;
+    System.out.printf("o lucro do distribuidor é: %.2f\nO imposto é: %.2f\nO valor final: %.2f: ",lucro,imposto,precof);
+    
+
+    }
+    
+}
