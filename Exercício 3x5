@@ -1,0 +1,18 @@
+package exerciciolista3x5;
+import java.util.Scanner;
+public class Exerciciolista3x5 {
+    public static void main(String[] args) {
+    int ano_atual,ano_naso,id,id2050;
+    Scanner e=new Scanner(System.in);
+    System.out.println("Insira o ano atual:");
+    ano_atual=e.nextInt();
+    System.out.println("Insira o ano de seu nascimento:");
+    ano_naso=e.nextInt();
+    id=ano_atual-ano_naso;
+    System.out.println("sua idade é: "+id);
+    id2050=2050-ano_naso;
+    System.out.println("sua idade em 2050 é: "+id2050);    
+    
+    }
+    
+}
