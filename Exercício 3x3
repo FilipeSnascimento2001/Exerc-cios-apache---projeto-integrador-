@@ -1,0 +1,19 @@
+package exerciciolista3x3;
+import java.lang.Math;
+import java.util.Scanner;
+
+public class Exerciciolista3x3 {
+    public static void main(String[] args) {
+        double n1,n2,e1,e2;
+    Scanner e=new Scanner(System.in);
+    System.out.println("Insira os valores:");
+    n1=e.nextDouble();
+    n2=e.nextDouble();
+    e1=Math.pow(n1, n2);
+    e2=Math.pow(n2, n1);
+    System.out.printf("%f elevado %f é %f\n",n1,n2,e1);
+    System.out.printf("%f elevado %f é %f\n",n2,n1,e2);       
+        
+    }
+    
+}
