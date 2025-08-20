@@ -1,0 +1,17 @@
+package exerciciolista3x4;
+import java.lang.Math;
+import java.util.Scanner;
+public class Exerciciolista3x4 {
+    public static void main(String[] args) {
+    Scanner e=new Scanner(System.in);
+    double pe,jar,pol,mi;
+    System.out.println("Insira a media em pés:");
+    pe=e.nextDouble();
+    jar=3*pe;
+    pol=12*pe;
+    mi=jar/1760;
+    System.out.println("Pés: "+pe+" polegadas "+pol);
+    System.out.println("Jardas "+jar+" milhas "+mi);
+    }
+    
+}
