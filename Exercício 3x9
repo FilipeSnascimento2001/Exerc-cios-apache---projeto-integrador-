@@ -1,0 +1,18 @@
+package exerciciolista3x9;
+import java.util.Scanner;
+public class Exerciciolista3x9 {
+
+    public static void main(String[] args) {
+    Scanner e=new Scanner(System.in);
+    double peso_r,g1,g2,quantidade_g,peso_f;
+    System.out.println("Insira o valor do peso em quilos da ração comprada: ");
+    peso_r=e.nextDouble();
+    g1=peso_r/100.0;
+    g2=peso_r/100.0;
+    quantidade_g=g1+g2;
+    peso_f=peso_r-quantidade_g*5;
+    System.out.printf("A quantidade fornecida em gramas para cada gato é: %.3f\nApós 5 dias de consumo restara: %.3f quilos de ração",g1,peso_f);
+
+    }
+    
+}
